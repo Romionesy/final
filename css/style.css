@@ -8,15 +8,15 @@
 
 /* ✏️ 顏色與字體：先決定一個強調色，其他盡量用灰階 */
 :root {
-  --ink: #1f2328;
-  --ink-soft: #5b636d;
+  --ink: #262729;
+  --ink-soft: #3A7584;
   --bg: #ffffff;
-  --bg-alt: #f5f6f8;
-  --line: #d8dde3;
-  --accent: #d9480f;
-  --radius: 10px;
+  --bg-alt: #F7EFD3;
+  --line: #E6DDC0;
+  --accent: #B04F7C;
+  --radius: 16px;
   --max-text: 680px;
-  --font: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
+  --font: "TaiwanPearl","PingFang TC", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
 }
 
 /* ---------- 基本設定 ---------- */
