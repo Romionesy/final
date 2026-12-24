@@ -200,7 +200,16 @@
     <!-- ============================================================
          ⑥ 結論｜Next Steps：所以呢？讀者該知道或做什麼
          ============================================================ -->
-    <section class="block block--alt" id="conclusion">
+    <section class="block block--alt" id="conclusion" style="position: relative; overflow: hidden">
+      <!-- 左右兩側的海報插圖（螢幕寬度 1023px 以下不顯示，避免擠到文字） -->
+      <picture>
+        <source media="(max-width: 1023px)" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7">
+        <img src="images/conclusion-left.png" alt="擺滿公共藝術的大樓，粉紅角色從屋頂後面探出頭，舉著旗子" style="position: absolute; left: 0; bottom: 0; width: min(50vw - 360px, 440px)">
+      </picture>
+      <picture>
+        <source media="(max-width: 1023px)" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7">
+        <img src="images/conclusion-right.png" alt="黃色小角色爬上梯子替雕塑刷油漆，旁邊有樹和行人" style="position: absolute; right: 0; bottom: 0; width: min(50vw - 360px, 440px)">
+      </picture>
       <div class="block-inner">
         <p class="label">結論</p>
         <h2>所以呢？</h2>
